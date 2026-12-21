@@ -35,4 +35,16 @@ public class Show {
         listOfActors.add(newActor);
         System.out.println("Актёр в список добавлен");
     }
+
+    public void changeActor(Actor newActor, String targetSurname) {
+        for (int i = 0; i < listOfActors.size(); i++) {
+            String currentSurname = listOfActors.get(i).getSurname();
+            if (currentSurname.equals(targetSurname)) {
+                listOfActors.set(i, newActor);
+                System.out.println("Актёр <" + targetSurname + "> заменён на <" + newActor.getSurname() + ">");
+                return;
+            }
+        }
+        System.out.println("Актёр с фамилией <" + targetSurname + "> отсутствует");
+    }
 }
