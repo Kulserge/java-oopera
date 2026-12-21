@@ -26,14 +26,15 @@ public class Show {
     }
 
     public void addNewActor(Actor newActor) {
+        String fullName = newActor.getName() + " " + newActor.getSurname();
         for (Actor actor : listOfActors) {
             if (actor.equals(newActor)) {
-                System.out.println("Такой актёр в списке уже есть!");
+                System.out.println("Актёр <" + fullName + "> в списке уже есть!");
                 return;
             }
         }
         listOfActors.add(newActor);
-        System.out.println("Актёр в список добавлен");
+        System.out.println("Актёр <" + fullName + "> в список добавлен");
     }
 
     public void changeActor(Actor newActor, String targetSurname) {
