@@ -12,4 +12,14 @@ public class Show {
         this.director = director;
         this.listOfActors = listOfActors;
     }
+
+    public void printDirectorInfo() {
+        System.out.println(director.getName() + " " + director.getSurname());
+    }
+
+    public void printAllActors() {
+        for (Actor actor : listOfActors) {
+            System.out.println(actor.getName() + " " + actor.getSurname() + " (" + actor.getHeight() + ")");
+        }
+    }
 }
