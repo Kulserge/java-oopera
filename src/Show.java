@@ -14,12 +14,25 @@ public class Show {
     }
 
     public void printDirectorInfo() {
-        System.out.println(director.getName() + " " + director.getSurname());
+        String info = "Режиссёр: " + director.getName() + " " + director.getSurname();
+        System.out.println(info);
     }
 
     public void printAllActors() {
+        System.out.println("Список актёров:");
         for (Actor actor : listOfActors) {
             System.out.println(actor.getName() + " " + actor.getSurname() + " (" + actor.getHeight() + ")");
         }
+    }
+
+    public void addNewActor(Actor newActor) {
+        for (Actor actor : listOfActors) {
+            if (actor.equals(newActor)) {
+                System.out.println("Такой актёр в списке уже есть!");
+                return;
+            }
+        }
+        listOfActors.add(newActor);
+        System.out.println("Актёр в список добавлен");
     }
 }
