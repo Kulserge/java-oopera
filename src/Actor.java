@@ -35,4 +35,9 @@ public class Actor extends Person {
         }
         return hash * 31 + height;
     }
+
+    @Override
+    public String toString() {
+        return getName() + " " + getSurname() + " (рост " + height + " см)";
+    }
 }
