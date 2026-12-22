@@ -14,14 +14,13 @@ public class Show {
     }
 
     public void printDirectorInfo() {
-        String info = "Режиссёр: " + director.getName() + " " + director.getSurname();
-        System.out.println(info);
+        System.out.println(director);
     }
 
     public void printAllActors() {
         System.out.println("Список актёров:");
         for (Actor actor : listOfActors) {
-            System.out.println(actor.getName() + " " + actor.getSurname() + " (" + actor.getHeight() + ")");
+            System.out.println(actor);
         }
     }
 
