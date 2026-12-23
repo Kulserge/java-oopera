@@ -1,4 +1,4 @@
-import java.util.Objects;
+package model.person;
 
 public class Actor extends Person {
     private final int height;
@@ -38,6 +38,6 @@ public class Actor extends Person {
 
     @Override
     public String toString() {
-        return getName() + " " + getSurname() + " (рост " + height + " см)";
+        return getFullName() + " (рост " + height + " см)";
     }
 }

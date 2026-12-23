@@ -1,3 +1,5 @@
+package model.person;
+
 public class Person {
     private final String name;
     private final String surname;
@@ -17,7 +19,7 @@ public class Person {
         return surname;
     }
 
-    public Gender getGender() {
-        return gender;
+    public String getFullName() {
+        return name + " " + surname;
     }
 }

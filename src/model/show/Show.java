@@ -1,3 +1,8 @@
+package model.show;
+
+import model.person.Actor;
+import model.person.Director;
+
 import java.util.ArrayList;
 
 public class Show {
@@ -13,6 +18,10 @@ public class Show {
         this.listOfActors = listOfActors;
     }
 
+    public String getTitle() {
+        return title;
+    }
+
     public void printDirectorInfo() {
         System.out.println(director);
     }
@@ -25,15 +34,14 @@ public class Show {
     }
 
     public void addNewActor(Actor newActor) {
-        String fullName = newActor.getName() + " " + newActor.getSurname();
         for (Actor actor : listOfActors) {
             if (actor.equals(newActor)) {
-                System.out.println("Актёр <" + fullName + "> в списке уже есть!");
+                System.out.println("Актёр <" + newActor.getFullName() + "> в списке уже есть!");
                 return;
             }
         }
         listOfActors.add(newActor);
-        System.out.println("Актёр <" + fullName + "> в список добавлен");
+        System.out.println("Актёр <" + newActor.getFullName() + "> в список добавлен");
     }
 
     public void changeActor(Actor newActor, String targetSurname) {
