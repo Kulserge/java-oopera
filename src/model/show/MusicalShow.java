@@ -7,8 +7,8 @@ import model.person.MusicAuthor;
 import java.util.ArrayList;
 
 public class MusicalShow extends Show {
-    private MusicAuthor musicAuthor;
-    private String librettoText;
+    private final MusicAuthor musicAuthor;
+    private final String librettoText;
 
     public MusicalShow(String title, int duration, Director director, ArrayList<Actor> listOfActors, MusicAuthor musicAuthor, String librettoText) {
         super(title, duration, director, listOfActors);

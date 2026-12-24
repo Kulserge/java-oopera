@@ -7,9 +7,9 @@ import java.util.ArrayList;
 
 public class Show {
     private final String title;
-    private int duration;
-    private Director director;
-    private ArrayList<Actor> listOfActors;
+    private final int duration;
+    private final Director director;
+    private final ArrayList<Actor> listOfActors;
 
     public Show(String title, int duration, Director director, ArrayList<Actor> listOfActors) {
         this.title = title;
