@@ -22,4 +22,9 @@ public class Person {
     public String getFullName() {
         return name + " " + surname;
     }
+
+    @Override
+    public String toString() {
+        return name + " " + surname;
+    }
 }

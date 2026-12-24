@@ -38,6 +38,6 @@ public class Actor extends Person {
 
     @Override
     public String toString() {
-        return getFullName() + " (рост " + height + " см)";
+        return super.toString() + " (рост " + height + " см)";
     }
 }

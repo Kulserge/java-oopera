@@ -10,6 +10,6 @@ public class Director extends Person {
 
     @Override
     public String toString() {
-        return "Режиссёр: " + getFullName();
+        return "Режиссёр: " + super.toString();
     }
 }
